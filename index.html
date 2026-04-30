@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sondos Ahmed | Front-End Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navbar -->
+  <header id="header">
+    <div class="logo">
+      Sondos <span class="logo-dot">Ahmed</span>
+    </div>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#cv" class="nav-link">CV</a></li>
+        <li><a href="#certificate" class="nav-link">Certificate</a></li>
+        <li><a href="#contact" class="nav-link contact-nav-btn">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">👋 Available for work</div>
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Sondos Ahmed</h1>
+      <div class="hero-title">
+        <span class="static-text">I'm a </span>
+        <span class="dynamic-text" id="typed-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">Crafting beautiful, responsive web experiences with clean code and creative design.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Let's Talk <i class="fas fa-paper-plane"></i></a>
+      </div>
+      <div class="hero-social">
+        <a href="https://www.facebook.com/share/1GDe7NpuXi/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/sondosahmed111/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sondos-ahmed-10b864356/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/sondos_ahmeeed?igsh=NzMxbXk3NWwwdHJt" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <div class="hero-image-ring ring-1"></div>
+      <div class="hero-image-ring ring-2"></div>
+      <div class="hero-image-ring ring-3"></div>
+      <div class="hero-img-container">
+        <img src="imges/sondos.jfif" alt="Sondos Ahmed" class="hero-photo">
+      </div>
+      <div class="floating-badge badge-html"><i class="fab fa-html5"></i> HTML5</div>
+      <div class="floating-badge badge-css"><i class="fab fa-css3-alt"></i> CSS3</div>
+      <div class="floating-badge badge-js"><i class="fab fa-js"></i> JS</div>
+      <div class="floating-badge badge-react"><i class="fab fa-react"></i> React</div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about reveal">
+    <div class="section-header">
+      <span class="section-tag">Who I Am</span>
+      <h2>About <span>Me</span></h2>
+    </div>
+    <div class="about-container">
+      <div class="about-image reveal-left">
+        <div class="about-img-wrapper">
+          <img src="imges/sondos.jfif" alt="Sondos Ahmed">
+          <div class="about-img-overlay">
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Years Exp.</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">10+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <p class="about-intro">
+          I'm <strong>Sondos Ahmed</strong>, a passionate front-end developer with a strong eye for design and detail. I specialize in creating responsive, user-friendly websites with modern interfaces and animations.
+        </p>
+        <p>
+          My goal is to bring ideas to life using HTML, CSS, JavaScript, and React. I enjoy turning static designs into real interactive products, focusing on user experience and accessibility.
+        </p>
+        <p>
+          I'm a continuous learner, always exploring new tools and technologies. When I'm not coding, you'll find me exploring design trends or contributing to open-source projects.
+        </p>
+        <div class="about-info-grid">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Cairo, Egypt</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <span>sooahmed655@gmail.com</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Front-End Diploma</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-briefcase"></i>
+            <span>Open to Work</span>
+          </div>
+        </div>
+        <a href="https://drive.google.com/file/d/1-B1Mzn-SWyeYuHrMFWeLolstXqlwM895/view?usp=sharing" class="btn btn-primary" target="_blank">
+          Download CV <i class="fas fa-download"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section reveal">
+    <div class="section-header">
+      <span class="section-tag">What I Know</span>
+      <h2>My <span>Skills</span></h2>
+    </div>
+    <div class="skills-container">
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fab fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <div class="skill-level">Expert</div>
+          </div>
+          <div class="skill-back">
+            <h3>HTML5</h3>
+            <ul class="skill-details">
+              <li>Semantic Markup</li>
+              <li>Accessibility</li>
+              <li>SEO Optimization</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+            <span class="skill-percent">95%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fab fa-css3-alt"></i></div>
+            <h3>CSS3</h3>
+            <div class="skill-level">Advanced</div>
+          </div>
+          <div class="skill-back">
+            <h3>CSS3</h3>
+            <ul class="skill-details">
+              <li>Flexbox / Grid</li>
+              <li>Animations</li>
+              <li>Variables</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 90%"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fab fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <div class="skill-level">Advanced</div>
+          </div>
+          <div class="skill-back">
+            <h3>JavaScript</h3>
+            <ul class="skill-details">
+              <li>ES6+</li>
+              <li>DOM Manipulation</li>
+              <li>Async / Await</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fab fa-react"></i></div>
+            <h3>React</h3>
+            <div class="skill-level">Intermediate</div>
+          </div>
+          <div class="skill-back">
+            <h3>React</h3>
+            <ul class="skill-details">
+              <li>Hooks</li>
+              <li>Context API</li>
+              <li>Component Lifecycle</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 80%"></div>
+            </div>
+            <span class="skill-percent">80%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Responsive</h3>
+            <div class="skill-level">Expert</div>
+          </div>
+          <div class="skill-back">
+            <h3>Responsive Design</h3>
+            <ul class="skill-details">
+              <li>Mobile First</li>
+              <li>Media Queries</li>
+              <li>Cross-Browser</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 92%"></div>
+            </div>
+            <span class="skill-percent">92%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-content">
+          <div class="skill-front">
+            <div class="skill-icon hexagon"><i class="fab fa-git-alt"></i></div>
+            <h3>Git</h3>
+            <div class="skill-level">Intermediate</div>
+          </div>
+          <div class="skill-back">
+            <h3>Git & GitHub</h3>
+            <ul class="skill-details">
+              <li>Version Control</li>
+              <li>Branching</li>
+              <li>Collaboration</li>
+            </ul>
+            <div class="skill-progress-container">
+              <div class="skill-progress" style="width: 78%"></div>
+            </div>
+            <span class="skill-percent">78%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="reveal">
+    <div class="section-header">
+      <span class="section-tag">What I Built</span>
+      <h2>My <span>Projects</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="imges/Homevers.PNG" alt="Homeverse">
+          <div class="project-overlay">
+            <div class="project-overlay-links">
+              <a href="https://sondosahmed111.github.io/Homeverse/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/sondosahmed111/Homeverse" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>Homeverse</h3>
+          <p>A real estate platform for browsing and booking properties like apartments and villas with a simple and responsive design.</p>
+          <div class="project-links">
+            <a href="https://sondosahmed111.github.io/Homeverse/" target="_blank">Live Demo <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/sondosahmed111/Homeverse" target="_blank" class="outline-link">View Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="imges/shopping.PNG" alt="E-commerce Website">
+          <div class="project-overlay">
+            <div class="project-overlay-links">
+              <a href="https://sondosahmed111.github.io/E-commerce-Wibsite/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/sondosahmed111/E-commerce-Wibsite" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span>React</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>E-commerce Website</h3>
+          <p>A fully responsive e-commerce platform featuring product filtering, cart functionality, and a clean modern UI.</p>
+          <div class="project-links">
+            <a href="https://sondosahmed111.github.io/E-commerce-Wibsite/" target="_blank">Live Demo <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/sondosahmed111/E-commerce-Wibsite" target="_blank" class="outline-link">View Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="imges/whether.PNG" alt="Weather App">
+          <div class="project-overlay">
+            <div class="project-overlay-links">
+              <a href="https://sondosahmed111.github.io/Weather/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/sondosahmed111/Weather" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>API</span>
+          </div>
+          <h3>Weather App</h3>
+          <p>A weather platform that shows current conditions and forecasts for different locations with a simple and responsive interface.</p>
+          <div class="project-links">
+            <a href="https://sondosahmed111.github.io/Weather/" target="_blank">Live Demo <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/sondosahmed111/Weather" target="_blank" class="outline-link">View Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="imges/pets.PNG" alt="Pets Adoption Platform">
+          <div class="project-overlay">
+            <div class="project-overlay-links">
+              <a href="https://sondosahmed111.github.io/Pets/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/sondosahmed111/Pets" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>Pets Adoption Platform</h3>
+          <p>A website for pet adoption with search functionality, pet profiles, and adoption request forms.</p>
+          <div class="project-links">
+            <a href="https://sondosahmed111.github.io/Pets/" target="_blank">Live Demo <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/sondosahmed111/Pets" target="_blank" class="outline-link">View Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="imges/academaya.PNG" alt="Skillrise Academy">
+          <div class="project-overlay">
+            <div class="project-overlay-links">
+              <a href="https://sondosahmed111.github.io/Skillrise-Academy/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="https://github.com/sondosahmed111/Skillrise-Academy" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span>Bootstrap</span><span>jQuery</span>
+          </div>
+          <h3>Skillrise Academy</h3>
+          <p>An educational platform with course listings, instructor profiles, and enrollment functionality.</p>
+          <div class="project-links">
+            <a href="https://sondosahmed111.github.io/Skillrise-Academy/" target="_blank">Live Demo <i class="fas fa-arrow-right"></i></a>
+            <a href="https://github.com/sondosahmed111/Skillrise-Academy" target="_blank" class="outline-link">View Code <i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CV Section -->
+  <section id="cv" class="reveal">
+    <div class="section-header">
+      <span class="section-tag">My Resume</span>
+      <h2>My <span>CV</span></h2>
+    </div>
+    <div class="cv-container">
+      <div class="cv-content reveal-left">
+        <h3>Professional Journey</h3>
+        <p>
+          With over 3 years of experience in front-end development, I have worked on a wide range of projects, from simple websites to large-scale web applications. My journey started with a passion for design, which grew into a love for bringing designs to life through code.
+        </p>
+        <p>
+          I specialize in building responsive, accessible, and high-performance web applications using modern technologies such as React, and advanced CSS techniques like CSS Grid and Flexbox.
+        </p>
+        <div class="cv-highlights">
+          <div class="cv-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Front-End Development Diploma — Route Academy</span>
+          </div>
+          <div class="cv-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Proficient in React, JavaScript ES6+, HTML5, CSS3</span>
+          </div>
+          <div class="cv-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>10+ completed projects with live deployments</span>
+          </div>
+        </div>
+        <a href="https://drive.google.com/file/d/1-B1Mzn-SWyeYuHrMFWeLolstXqlwM895/view?usp=sharing" class="btn btn-primary" target="_blank">
+          Download CV <i class="fas fa-download"></i>
+        </a>
+      </div>
+      <div class="cv-image reveal-right">
+        <img src="imges/CV.PNG" alt="CV Preview">
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificate Section -->
+  <section id="certificate" class="reveal">
+    <div class="section-header">
+      <span class="section-tag">My Achievement</span>
+      <h2>My <span>Certificate</span></h2>
+    </div>
+    <div class="certificate-container">
+      <div class="certificate-image reveal-left">
+        <img src="imges/ca.PNG" alt="Certificate">
+      </div>
+      <div class="certificate-content reveal-right">
+        <h3>Route Web Development Certification</h3>
+        <p>Successfully completed a Full Front-End Development Diploma. Throughout the diploma, I gained strong foundational skills in HTML, CSS, and JavaScript, and received hands-on training with the React framework.</p>
+        <p>I also explored advanced technologies such as TypeScript, Tailwind CSS, and SASS, and worked on real-world projects that significantly improved my practical experience and confidence.</p>
+        <p>The journey was full of challenges, but every step brought me closer to my goal. I'm truly proud of what I've achieved so far, and I'm excited to keep learning and growing in this field 💪💻</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section reveal">
+    <div class="contact-wrapper">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-card reveal-left">
+          <div class="contact-header">
+            <h3>Contact Information</h3>
+            <div class="divider"></div>
+          </div>
+          <div class="contact-details">
+            <div class="detail-item">
+              <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:sooahmed655@gmail.com">sooahmed655@gmail.com</a>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h4>Phone</h4>
+                <p>+201225450914 / 01503037212</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Location</h4>
+                <p>Cairo, Egypt</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <p>Follow me on social media:</p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/sondos-ahmed-10b864356/" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://github.com/sondosahmed111/" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.facebook.com/share/1GDe7NpuXi/" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="https://www.instagram.com/sondos_ahmeeed?igsh=NzMxbXk3NWwwdHJt" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container reveal-right">
+          <div class="form-header">
+            <h3>Send Me a Message</h3>
+            <p>Have a project in mind or want to collaborate? I'd love to hear from you!</p>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group floating">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Your Name</label>
+              <span class="highlight"></span>
+            </div>
+            <div class="form-group floating">
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <label for="email">Email Address</label>
+              <span class="highlight"></span>
+            </div>
+            <div class="form-group floating">
+              <textarea id="message" name="message" placeholder=" " required></textarea>
+              <label for="message">Your Message</label>
+              <span class="highlight"></span>
+            </div>
+            <button type="submit" class="submit-btn">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Sondos<span class="logo-dot">.</span><span class="logo-bracket">/&gt;</span>
+      </div>
+      <p>Let's create something amazing together</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1GDe7NpuXi/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/sondosahmed111/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sondos-ahmed-10b864356/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/sondos_ahmeeed?igsh=NzMxbXk3NWwwdHJt" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="copyright">© 2025 Sondos Ahmed. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
